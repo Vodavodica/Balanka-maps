@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>balanka web</name>
+	<gx:CascadingStyle kml:id="__managed_style_1CC1C5D99B39DA1CACFE">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2258&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_256E1C978F39DA1A9038">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2261&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1077F628E339DA1A9038">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2261&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_08CDC1FC4F39DA1A9038">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1077F628E339DA1A9038</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_256E1C978F39DA1A9038</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_22559087FF39DA192DFD">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=757575&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0B5A0D345E39DA192DFD">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_137608D08839DA192DFD</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_22559087FF39DA192DFD</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_202D29582739DA174D38">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffd27619</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_18A17CE1AD39DA174D38">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffd27619</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0BA689798A39DA174D38">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_18A17CE1AD39DA174D38</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_202D29582739DA174D38</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0B7037D69939DA141B7D">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0BAD54917F39DA141B7C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1AD6E7C0A939DA141B7C</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0B7037D69939DA141B7D</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0667DF9D3539DA0AC9FA">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_165F54FDE139DA0AC9FA</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_007BC7115439DA0AC9FB</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_10FBDA093039DA10838C">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffa21f7b</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B01D903E739DA12AA1F">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff236d31</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_06EC431D5439DA1CACFF">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2258&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1AD6E7C0A939DA141B7C">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_165F54FDE139DA0AC9FA">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_066FC0725A39DA12AA1F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B01D903E739DA12AA1F</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2EA90E6A0539DA12AA1F</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_29D6EC3C6039DA10838C">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffa21f7b</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_04B13BE5AB39DA10838C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_10FBDA093039DA10838C</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_29D6EC3C6039DA10838C</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_292F9FD93A39DA097C01">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1328</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0805A97A8139DA0DB85F">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1E482B701939DA097C01">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42187</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_137608D08839DA192DFD">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=757575&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_007BC7115439DA0AC9FB">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_022B07BC5639DA1CACFE">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CC1C5D99B39DA1CACFE</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_06EC431D5439DA1CACFF</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0F96EF94F139DA0DB85E">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0805A97A8139DA0DB85F</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_173071E69039DA0DB85F</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_28197E808D39DA0E65A7">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B7C347D8139DA0E65A7">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_173071E69039DA0DB85F">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_01D47C0CFF39DA097C01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1E482B701939DA097C01</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_292F9FD93A39DA097C01</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_2EA90E6A0539DA12AA1F">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff236d31</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0B83012AF439DA0E65A7">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B7C347D8139DA0E65A7</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28197E808D39DA0E65A7</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0B6D4BF8E539D9CF0DAF">
+		<name>restoran hrana i pice</name>
+		<LookAt>
+			<longitude>19.91753711794371</longitude>
+			<latitude>43.68881591675103</latitude>
+			<altitude>771.7523050380278</altitude>
+			<heading>1.839892363225956e-08</heading>
+			<tilt>0.07151059514307122</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>190.5002005442475</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91753711794371,43.68881591675103,771.7523050380278</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06119DC18739D9FD1BEB">
+		<name>Trzni centar</name>
+		<LookAt>
+			<longitude>19.91730220457655</longitude>
+			<latitude>43.68894046602907</latitude>
+			<altitude>772.9212102415047</altitude>
+			<heading>359.9999999999998</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>213.3630133383122</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91730220457655,43.68894046602907,772.9212102415047</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="015466071439D9FD9942">
+		<name>policiska stanica</name>
+		<LookAt>
+			<longitude>19.91676287627857</longitude>
+			<latitude>43.68903406495298</latitude>
+			<altitude>775.1472549243609</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>211.1369671630018</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91676287627857,43.68903406495298,775.1472549243609</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06B9BDB55039D9FE305E">
+		<name>Bolnica</name>
+		<LookAt>
+			<longitude>19.91699616625796</longitude>
+			<latitude>43.68899423056748</latitude>
+			<altitude>774.0272378659513</altitude>
+			<heading>4.330584106487571e-13</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>212.256978296864</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91699616625796,43.68899423056748,774.0272378659513</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0322F72A5639D9FE8E4A">
+		<name>vatrogasna stanica</name>
+		<LookAt>
+			<longitude>19.91706384774218</longitude>
+			<latitude>43.68895950598969</latitude>
+			<altitude>773.6355996913597</altitude>
+			<heading>3.508115153809081e-09</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>212.6485870156466</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91706858005566,43.68896032145066,773.6355996913597</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09625069E239D9FFDE28">
+		<name>restoran moja zgrada</name>
+		<LookAt>
+			<longitude>19.91798694330301</longitude>
+			<latitude>43.68887829930905</latitude>
+			<altitude>767.0916331744813</altitude>
+			<heading>342.541832279541</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>304.5111246925444</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91798694330301,43.68887829930905,767.0916331744813</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AEA2972FE39DA00AFE6">
+		<name>hotel balanka</name>
+		<LookAt>
+			<longitude>19.917606101039</longitude>
+			<latitude>43.68882380516767</latitude>
+			<altitude>771.091395731454</altitude>
+			<heading>342.5415379915011</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>74.66610325271178</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.917606101039,43.68882380516767,771.091395731454</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="058D1CABCF39DA00E464">
+		<name>restoran šupa</name>
+		<LookAt>
+			<longitude>19.9175784235293</longitude>
+			<latitude>43.68871357129022</latitude>
+			<altitude>771.0895118866213</altitude>
+			<heading>342.5414822383728</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>151.5239034784827</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.9175784235293,43.68871357129022,771.0895118866213</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B7BCAA6A139DA01137D">
+		<name>benu apoteka</name>
+		<LookAt>
+			<longitude>19.91759097517324</longitude>
+			<latitude>43.68867170943967</latitude>
+			<altitude>770.8725317091106</altitude>
+			<heading>342.5414877552493</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>151.7408689860895</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91759097517324,43.68867170943967,770.8725317091106</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0073FD96A039DA013863">
+		<name>palata</name>
+		<LookAt>
+			<longitude>19.91730641778429</longitude>
+			<latitude>43.688568243581</latitude>
+			<altitude>771.3514379929463</altitude>
+			<heading>342.541287610998</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>151.2619850169176</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91730641778429,43.688568243581,771.3514379929463</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="044B6157F939DA015308">
+		<name>šupa</name>
+		<LookAt>
+			<longitude>19.91720444920375</longitude>
+			<latitude>43.6884662836744</latitude>
+			<altitude>770.0194412618433</altitude>
+			<heading>342.541214893295</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>152.5939784745242</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91720444920375,43.6884662836744,770.0194412618433</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B0EE1F11739DA016F40">
+		<name>zoo 1</name>
+		<LookAt>
+			<longitude>19.91726408653764</longitude>
+			<latitude>43.6883916292999</latitude>
+			<altitude>768.0378069289934</altitude>
+			<heading>342.5412521430786</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>154.5756052757861</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91726408653764,43.6883916292999,768.0378069289934</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09F7FEE83039DA019600">
+		<name>zoo 2</name>
+		<LookAt>
+			<longitude>19.91685989240386</longitude>
+			<latitude>43.68865519886015</latitude>
+			<altitude>772.1157353739476</altitude>
+			<heading>342.540966376638</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>150.4976805004299</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91685989240386,43.68865519886015,772.1157353739476</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03E19906AA39DA020E94">
+		<name>fabrika ulja</name>
+		<LookAt>
+			<longitude>19.91845367958671</longitude>
+			<latitude>43.68915381012067</latitude>
+			<altitude>760.7805674367276</altitude>
+			<heading>342.5419654035862</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>302.3110142509177</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91845367958671,43.68915381012067,760.7805674367276</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="087A9B9B6E39DA023314">
+		<name>fabrika lekova</name>
+		<LookAt>
+			<longitude>19.9185160155258</longitude>
+			<latitude>43.68924691501602</latitude>
+			<altitude>758.6164343444867</altitude>
+			<heading>342.5420049501927</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>304.4751762359374</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.9185160155258,43.68924691501602,758.6164343444867</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="066FF3216D39DA0327AF">
+		<name>Odbolski stadion balanka blue</name>
+		<LookAt>
+			<longitude>19.91740303145576</longitude>
+			<latitude>43.68883249466178</latitude>
+			<altitude>772.2720101325068</altitude>
+			<heading>342.5412154366254</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00024072933885</gx:fovy>
+			<range>144.5024004068364</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01D47C0CFF39DA097C01</styleUrl>
+		<Point>
+			<coordinates>19.91740303145576,43.68883249466178,772.2720101325068</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00FDCBF8EF39DA0A8D8F">
+		<name>Nađina ulica</name>
+		<LookAt>
+			<longitude>19.91716599738248</longitude>
+			<latitude>43.68881136583641</latitude>
+			<altitude>772.6801831801691</altitude>
+			<heading>4.125968303818108e-05</heading>
+			<tilt>0</tilt>
+			<gx:fovy>29.99999999999999</gx:fovy>
+			<range>110.1221401725161</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0B83012AF439DA0E65A7</styleUrl>
+		<LineString>
+			<coordinates>
+				19.9163024523333,43.68909380531597,0 19.91644021925379,43.6890721903023,0 19.91716676825231,43.68881095090295,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="011DCF556939DA0C2A0D">
+		<name>Kikin auto put</name>
+		<LookAt>
+			<longitude>19.91818190764949</longitude>
+			<latitude>43.68912197034366</latitude>
+			<altitude>765.2702994603594</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>29.99999999999999</gx:fovy>
+			<range>138.601314077041</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0667DF9D3539DA0AC9FA</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91717136201456,43.68881749797538,0 19.91719887169308,43.68883524122499,0 19.91730283032042,43.68887633506581,0 19.91734901914397,43.68889204403042,0 19.91742791265398,43.68891562283275,0 19.91818095643779,43.68912260665979,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07C083009239DA0DB856">
+		<name>Sofina Magistrala </name>
+		<LookAt>
+			<longitude>19.91711225927242</longitude>
+			<latitude>43.68880325416067</latitude>
+			<altitude>772.707376532035</altitude>
+			<heading>13.04447271556998</heading>
+			<tilt>0</tilt>
+			<gx:fovy>29.99999999999999</gx:fovy>
+			<range>196.1390902812855</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F96EF94F139DA0DB85E</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91819514751132,43.68912846953018,0 19.91824328256023,43.68915800905582,0 19.91826677267486,43.68919101538463,0 19.91827622583574,43.6892352144574,0 19.91827264497827,43.68927234314446,0 19.91828166241206,43.68932866700167,0 19.91831010988796,43.68935788947261,0 19.91837244544384,43.68937663143676,0 19.91837372267188,43.68937714256475,0 19.91845612943126,43.68938473376849,0 19.91852561169676,43.68938134595942,0 19.91860104021191,43.68936705153186,0 19.91867532371134,43.68933721710642,0 19.91871269134493,43.68930574567933,0 19.91875153914197,43.68925951148884,0 19.91880895153936,43.6892185818959,0 19.91887992421728,43.68921444621423,0 19.91893790601702,43.68923275524865,0 19.91899261117455,43.68925649135022,0 19.91904973822649,43.6892835766493,0 19.9191491621886,43.68937030676811,0 19.91920503136932,43.68944737001828,0 19.91926282981521,43.68952348198052,0 19.91938317824625,43.68964503093579,0 19.91942794987408,43.68969498278371,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="00D015EB5439DA103CC3">
+		<name>Danilov bulevar </name>
+		<LookAt>
+			<longitude>19.91744488694331</longitude>
+			<latitude>43.68873288352705</latitude>
+			<altitude>771.7969510939186</altitude>
+			<heading>356.4718545329493</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>208.2190928244017</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_04B13BE5AB39DA10838C</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91718463461288,43.68880458991934,0 19.91738655863998,43.68874113520972,0 19.91750306311899,43.68872849148008,0 19.91752579016461,43.68871278193418,0 19.91753301936745,43.6886849387482,0 19.91754887508367,43.68867134655182,0 19.91754976885714,43.68866097823533,0 19.91754012839056,43.68865472508157,0 19.91753100272586,43.6886542289884,0 19.91752235150913,43.68866037032119,0 19.91752590186358,43.68866909030363,0 19.91753157612934,43.68867376496092,0 19.91753637492514,43.68868320723617,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E43290CA939DA122BEB">
+		<name>Jankov trg</name>
+		<LookAt>
+			<longitude>19.91753861179501</longitude>
+			<latitude>43.68882850107433</latitude>
+			<altitude>771.8291097357591</altitude>
+			<heading>11.63234766391899</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>54.51787407326265</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_066FC0725A39DA12AA1F</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91751577834849,43.68874411949141,0 19.9175216083529,43.68878495467985,0 19.91754926517844,43.6887825665458,0 19.91747309657498,43.68879001019494,0 19.91748141801292,43.6888573039729,0 19.91748064759881,43.68885103182664,0 19.91757054276538,43.68884282913513,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E880722AD39DA13EAF9">
+		<name>Filipov Bulevar </name>
+		<LookAt>
+			<longitude>19.91812906201093</longitude>
+			<latitude>43.68870777240969</latitude>
+			<altitude>765.2115409470224</altitude>
+			<heading>0.02489245443345896</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>237.9596612188834</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BAD54917F39DA141B7C</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91782541055825,43.68902455074134,0 19.91786601093643,43.68901991970387,0 19.9179002230862,43.68899337612326,0 19.91793978936979,43.68895991743403,0 19.91796826669934,43.68893409126209,0 19.91799384037354,43.68889831313497,0 19.91798898850703,43.68884163163715,0 19.9179816709227,43.68879103152449,0 19.91794123872806,43.6887933166949,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07E9F8CB0839DA15B2EB">
+		<name>OŠ &quot;Jana Mitrić&quot;</name>
+		<LookAt>
+			<longitude>19.91746719880383</longitude>
+			<latitude>43.68856997562121</latitude>
+			<altitude>771.181248721618</altitude>
+			<heading>336.8934475656065</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.0002562835205</gx:fovy>
+			<range>206.7589967751337</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F96EF94F139DA0DB85E</styleUrl>
+		<Point>
+			<coordinates>19.91746719880383,43.68856997562121,771.181248721618</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DE10BF61939DA172764">
+		<name>Janina ulica</name>
+		<LookAt>
+			<longitude>19.91757435861521</longitude>
+			<latitude>43.6887600756901</latitude>
+			<altitude>771.2425639983232</altitude>
+			<heading>348.6277005733468</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00022271932803</gx:fovy>
+			<range>108.5757075656329</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0BA689798A39DA174D38</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91765197936142,43.68897479823244,0 19.91763106132224,43.68879610869707,0 19.91761690522419,43.68877259325867,0 19.91759324869452,43.68876132323518,0 19.91757401841572,43.688761418647,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03BDBF255239DA1788F9">
+		<name>Lukino Igralište </name>
+		<LookAt>
+			<longitude>19.91767179126546</longitude>
+			<latitude>43.68875657234796</latitude>
+			<altitude>770.2406428053462</altitude>
+			<heading>348.6277619846567</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00022271932803</gx:fovy>
+			<range>109.5776172419573</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0B5A0D345E39DA192DFD</styleUrl>
+		<Point>
+			<coordinates>19.91767179126546,43.68875657234796,770.2406428053462</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B8F42187739DA196616">
+		<name>Granični prelaz   Balanka-Jankeza</name>
+		<LookAt>
+			<longitude>19.91941803516188</longitude>
+			<latitude>43.68968102427943</latitude>
+			<altitude>739.2531034057803</altitude>
+			<heading>348.628246428025</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00022271932803</gx:fovy>
+			<range>137.2572914453667</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_08CDC1FC4F39DA1A9038</styleUrl>
+		<Point>
+			<coordinates>19.91941803516188,43.68968102427943,739.2531034057803</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E61CF9D4F39DA1B7977">
+		<LookAt>
+			<longitude>19.91820344763505</longitude>
+			<latitude>43.68934654270223</latitude>
+			<altitude>761.5594080087341</altitude>
+			<heading>348.6288590283626</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00022271932803</gx:fovy>
+			<range>64.21629716056486</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F96EF94F139DA0DB85E</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91828066748033,43.68932026193535,0 19.91827492552864,43.68933480163649,0 19.91826021723343,43.68934503945319,0 19.91824711472567,43.68934926836637,0 19.91822912998394,43.68935279471678,0 19.91820429184889,43.68935220511838,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0477C0523F39DA1BF905">
+		<name>Untitled measurement</name>
+		<LookAt>
+			<longitude>19.91831407081085</longitude>
+			<latitude>43.68935404439433</latitude>
+			<altitude>759.6433466184595</altitude>
+			<heading>348.628946663376</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00022271932803</gx:fovy>
+			<range>25.00373923572624</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F96EF94F139DA0DB85E</styleUrl>
+		<LineString>
+			<coordinates>
+				19.91825916949512,43.68934533620283,0 19.91827598348458,43.68934579566755,0 19.91829457700464,43.68935012054077,0 19.91830966356344,43.68935721289959,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DFD97C53C39DA1C34EF">
+		<name>naplatna rampa</name>
+		<LookAt>
+			<longitude>19.91818774673697</longitude>
+			<latitude>43.68912614990766</latitude>
+			<altitude>765.2103974570143</altitude>
+			<heading>348.6288245247906</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00022271932803</gx:fovy>
+			<range>92.32624031848901</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_022B07BC5639DA1CACFE</styleUrl>
+		<Point>
+			<coordinates>19.91818774673697,43.68912614990766,765.2103974570143</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

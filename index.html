@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<!-- Omnivore plugin za KML -->
+<script src="https://unpkg.com/leaflet-omnivore@0.3.4/leaflet-omnivore.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balanka Maps</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-omnivore@0.3.4/leaflet-omnivore.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Balanka Maps</h1>
+    <div id="auth-buttons">
+        <button onclick="openModal('loginModal')">Login</button>
+        <button onclick="openModal('registerModal')">Register</button>
+        <button id="logoutBtn" style="display:none;" onclick="logout()">Logout</button>
+    </div>
+    <div id="map-buttons">
+        <button onclick="loadKML()">Učitaj KML</button>
+        <button onclick="openModal('devLoginModal')">Dev Mode</button>
+    </div>
+</header>
+
+<div id="map"></div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <h2>Login</h2>
+        <input type="text" id="loginUser" placeholder="Korisničko ime">
+        <input type="password" id="loginPass" placeholder="Lozinka">
+        <button onclick="login()">Prijavi se</button>
+        <button onclick="closeModal('loginModal')">Zatvori</button>
+    </div>
+</div>
+
+<!-- Register Modal -->
+<div id="registerModal" class="modal">
+    <div class="modal-content">
+        <h2>Registracija</h2>
+        <input type="text" id="registerUser" placeholder="Korisničko ime">
+        <input type="password" id="registerPass" placeholder="Lozinka">
+        <button onclick="register()">Registruj</button>
+        <button onclick="closeModal('registerModal')">Zatvori</button>
+    </div>
+</div>
+
+<!-- Dev Login Modal -->
+<div id="devLoginModal" class="modal">
+    <div class="modal-content">
+        <h2>Developer Mode</h2>
+        <input type="password" id="devPass" placeholder="Lozinka">
+        <button onclick="checkDevPass()">Ulaz</button>
+        <button onclick="closeModal('devLoginModal')">Zatvori</button>
+    </div>
+</div>
+
+<!-- Dev Panel -->
+<div id="devPanel" class="modal">
+    <div class="modal-content large">
+        <h2>Developer Panel</h2>
+        <h3>Nalozi:</h3>
+        <ul id="accountList"></ul>
+        <button onclick="refreshAccounts()">Osveži listu</button>
+        <hr>
+        <h3>Mapa:</h3>
+        <button onclick="enableMarkerAdd()">Dodaj markere</button>
+        <button onclick="clearMarkers()">Obriši markere</button>
+        <button onclick="exportKML()">Export KML</button>
+        <hr>
+        <h3>Edit HTML koda uživo:</h3>
+        <textarea id="liveEditor"></textarea>
+        <button onclick="applyLiveCode()">Sačuvaj izmene</button>
+        <button onclick="closeModal('devPanel')">Zatvori</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
